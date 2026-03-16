@@ -1,0 +1,32 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+.env.local
+.env.*.local
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Node.js (if using npm)
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# Build and Distribution
+dist/
+build/
+*.log
+
+# Temporary Files
+*.tmp
+*.bak
+
+# OS specific
+.AppleDouble
+.LSOverride

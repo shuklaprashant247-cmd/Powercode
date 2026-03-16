@@ -1,0 +1,22 @@
+{
+  "name": "powercode",
+  "version": "1.0.0",
+  "description": "A modern, responsive website for a web development agency showcasing Web Design, Development, and Optimization services.",
+  "main": "script.js",
+  "scripts": {
+    "start": "open index.html"
+  },
+  "keywords": [
+    "web-design",
+    "web-development",
+    "optimization",
+    "responsive",
+    "portfolio"
+  ],
+  "author": "Powercode Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/powercode.git"
+  }
+}
